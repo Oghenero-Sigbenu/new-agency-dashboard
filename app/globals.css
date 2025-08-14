@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+@font-face {
+  font-family: 'black';
+  src: url('../public/fonts/PushPenny-Black.ttf');
+}
+
+@font-face {
+  font-family: 'bold';
+  src: url('../public/fonts/PushPenny-Bold.ttf');
+}
+
+@font-face {
+  font-family: 'book';
+  src: url('../public/fonts/PushPenny-Book.ttf');
+}
+
+@font-face {
+  font-family: 'extra-bold';
+  src: url('../public/fonts/PushPenny-ExtraBold.ttf');
+}
+
+@font-face {
+  font-family: 'light';
+  src: url('../public/fonts/PushPenny-Light.ttf');
+}
+
+@font-face {
+  font-family: 'medium';
+  src: url('../public/fonts/PushPenny-Medium.ttf');
+}
+
+::-webkit-scrollbar {
+  /* width: 4px; */
+  /* height: 4px; */
+  background-color: #F4F5F7;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgb(250, 169, 67, 0.2);
+  background-color: #dddddd;
+  /* background-color: red; */
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar:vertical {
+  width: 5px;
+}
+::-webkit-scrollbar:horizontal {
+  height: 3px;
+}
+
+body {
+}
+
+* {
+  box-sizing: border-box;
+}
